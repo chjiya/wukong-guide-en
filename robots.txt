@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://chjiya.github.io/wukong-guide-en/sitemap.xml
